@@ -19,7 +19,7 @@ cd ~/.claude/skills/html2img
 npm install
 ```
 
-> 仅安装 `puppeteer-core`（约 1MB），不下载浏览器。需要系统已安装 Chrome、Edge 或 Chromium。
+> 仅安装 `puppeteer-core`（不下载浏览器，`node_modules` 约 51MB）。需要系统已安装 Chrome、Edge 或 Chromium。
 
 ## 使用
 
